@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="Pragma" content="no-cache">
+  <meta http-equiv="Expires" content="0">
+  <title>SO-CHIMA RESOURCES CONCEPTS — Taraba's Premier Online Grocery Store</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<div class="app">
+  <!-- Desktop Header -->
+  <header class="desktop-header">
+    <div class="header-inner">
+      <div class="logo" data-nav="home" style="cursor:pointer">
+        <span class="site-logo-text">SO-CHIMA</span>
+      </div>
+      <nav class="nav-links">
+        <a href="#" data-nav="home">Home</a>
+        <a href="#" data-nav="shop">Shop</a>
+        <a href="#" data-nav="wholesale">Wholesale</a>
+        <a href="#" data-nav="cart">Cart <span class="cart-count badge" style="display:none">0</span></a>
+        <a href="#" data-nav="home" onclick="document.getElementById('page-home').querySelector('.locations').scrollIntoView({behavior:'smooth'})">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <button class="btn-cart" data-nav="cart" title="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" style="display:none">0</span>
+        </button>
+        <button class="btn-signup" data-nav="shop">Shop Now</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Header -->
+  <header class="mobile-header">
+    <div class="mobile-header-inner">
+      <button class="hamburger" onclick="document.querySelector('.mobile-menu').classList.toggle('open')">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18"/><path d="M3 6h18"/><path d="M3 18h18"/></svg>
+      </button>
+      <div class="logo" data-nav="home" style="cursor:pointer">
+        <span class="site-logo-text">SO-CHIMA</span>
+      </div>
+      <button class="btn-cart" data-nav="cart" title="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+        <span class="cart-count" style="display:none">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu">
+    <a href="#" data-nav="home" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Home</a>
+    <a href="#" data-nav="shop" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Shop</a>
+    <a href="#" data-nav="wholesale" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Wholesale</a>
+    <a href="#" data-nav="cart" onclick="document.querySelector('.mobile-menu').classList.remove('open')">Cart</a>
+    <a href="#" data-nav="home" onclick="document.querySelector('.mobile-menu').classList.remove('open');document.getElementById('page-home').querySelector('.locations').scrollIntoView({behavior:'smooth'})">Contact</a>
+  </div>
+
+  <!-- ==================== PAGE: HOME ==================== -->
+  <div id="page-home" class="page active">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-content box">
+        <div class="hero-text">
+          <h1>Groceries delivered across <span class="highlight-gold">Taraba State</span></h1>
+          <p>Shop from Taraba's trusted online grocery store and enjoy quality foodstuff delivered to your doorstep anywhere in the state.</p>
+          <div class="hero-search">
+            <input type="text" placeholder="Search for products..." id="hero-search-input" />
+            <button class="btn-search-hero" onclick="searchQuery=document.getElementById('hero-search-input').value;navigate('shop')">Search</button>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=600&h=600&fit=crop" alt="Grocery store" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features section">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">Features</p>
+          <h2>Cool features to simplify your shopping experience</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card card-blue">
+            <div class="card-icon">
+              <svg width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+            </div>
+            <div class="card-text">
+              <h3>Easy Reorder</h3>
+              <p>Streamline your shopping with quick reorder. Effortlessly repeat past orders and save time on every purchase.</p>
+            </div>
+          </div>
+          <div class="feature-card card-gold">
+            <div class="card-icon">
+              <svg width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M12 9v6"/><path d="M9 12h6"/></svg>
+            </div>
+            <div class="card-text">
+              <h3>Wallet Integration</h3>
+              <p>Fund your wallet with ease and enjoy fast, reliable transactions with zero stress.</p>
+            </div>
+          </div>
+          <div class="feature-card card-silver">
+            <div class="card-icon">
+              <svg width="76" height="76" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div class="card-text">
+              <h3>Doorstep Delivery</h3>
+              <p>Tailored delivery to your doorstep in Taraba State. Choose your preferred delivery time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose -->
+    <section class="why-choose section bg-soft">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">WHY CHOOSE SO-CHIMA?</p>
+          <h2>Discover why we are Taraba State's ultimate grocery destination</h2>
+        </div>
+        <div class="why-content">
+          <div class="why-image">
+            <img src="https://images.unsplash.com/photo-1553729459-afe8f04b07d4?w=600&h=800&fit=crop" alt="Grocery shopping" />
+          </div>
+          <div class="why-features">
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <h4>Convenience</h4>
+              <p>Shop from the comfort of your home and save the stress of visiting physical markets across Taraba.</p>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M12 22V12"/></svg></div>
+              <h4>Wide Product Range</h4>
+              <p>Groceries, fresh food, and household essentials — everything you need delivered to you.</p>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><path d="M9 12l2 2 4-4"/></svg></div>
+              <h4>Quality Assurance</h4>
+              <p>We guarantee high-quality products. Return or refund within 6 hours of delivery.</p>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2"/><circle cx="12" cy="12" r="4"/></svg></div>
+              <h4>Cost Savings</h4>
+              <p>Competitive prices and regular deals to help you save money on every shopping run.</p>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <h4>Time Efficiency</h4>
+              <p>Browse, add to cart, and checkout in minutes. Shopping has never been this fast.</p>
+            </div>
+            <div class="why-item">
+              <div class="why-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <h4>Delivery Options</h4>
+              <p>Same-day and next-day delivery available across all regions of Taraba State.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Locations (Taraba only) -->
+    <section class="locations section bg-white">
+      <div class="box py-9">
+        <h2 class="locations-title">We deliver exclusively in <span class="highlight-gold">Taraba State</span></h2>
+        <p class="locations-sub">Currently serving all major towns and communities across Taraba State, Nigeria.</p>
+        <div class="map-container">
+          <div class="map-placeholder">
+            <div class="map-icon">
+              <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Taraba State</h3>
+            <p>Jalingo, Wukari, Bali, Gashaka, Ibi, Takum, Donga, Karim Lamido, Lau, Ardo Kola, and surrounding areas.</p>
+            <span class="delivery-badge">Same-day & next-day delivery</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section bg-white">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">Testimonials</p>
+          <h2>What our customers say</h2>
+        </div>
+        <div class="testimonial-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"SO-CHIMA has transformed the way I shop for my restaurant. The wholesale prices are unbeatable and delivery is always on time."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AM</div>
+              <div><strong>Amina Mohammed</strong><span>Restaurant Owner, Jalingo</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I run a supermarket in Wukari and SO-CHIMA is my go-to for bulk supplies. Their customer service is excellent!"</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">DJ</div>
+              <div><strong>David John</strong><span>Supermarket Owner, Wukari</span></div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"As a small retailer, finding reliable wholesale suppliers was tough until I found SO-CHIMA. Fair prices and consistent quality."</p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">PG</div>
+              <div><strong>Patience Gabriel</strong><span>Retailer, Bali</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section bg-soft">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">FAQ</p>
+          <h2>Frequently asked questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>How do I place a wholesale order?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><p>Simply browse our wholesale catalog, add products to your request list, fill in your details, and submit. Our team will contact you within 24 hours to confirm pricing and delivery.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>What is the minimum order quantity for wholesale?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><p>Minimum order quantities vary by product and are displayed on each product card. Generally, wholesale orders start from carton quantities.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>Do you deliver outside Taraba State?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><p>Currently we deliver exclusively within Taraba State. We cover Jalingo, Wukari, Bali, Gashaka, Ibi, Takum, Donga, and all surrounding areas.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>What payment methods do you accept?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><p>We accept bank transfers, mobile money, and cash on delivery. For wholesale orders, we require a deposit before dispatch with balance on delivery.</p></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question" onclick="toggleFaq(this)">
+              <span>How can I track my order?</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="faq-answer"><p>You can track your order using the Order Tracking section above. Simply enter your Order ID and phone number to see real-time status updates.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Delivery Info -->
+    <section class="delivery-info section bg-white">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">Delivery</p>
+          <h2>Delivery information</h2>
+        </div>
+        <div class="delivery-grid">
+          <div class="delivery-card">
+            <div class="delivery-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="M12 22V12"/></svg>
+            </div>
+            <h3>Same-Day Delivery</h3>
+            <p>Order before 12pm and get your groceries delivered the same day within Jalingo metropolis.</p>
+          </div>
+          <div class="delivery-card">
+            <div class="delivery-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <h3>Next-Day Delivery</h3>
+            <p>For orders placed after 12pm, we deliver the next business day to all locations across Taraba State.</p>
+          </div>
+          <div class="delivery-card">
+            <div class="delivery-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <h3>Free Delivery</h3>
+            <p>Enjoy free delivery on all retail orders above ₦10,000. Wholesale orders include delivery in pricing.</p>
+          </div>
+          <div class="delivery-card">
+            <div class="delivery-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="1.5"><path d="M12 22s-8-4.5-8-11.8A8 8 0 0 1 12 2a8 8 0 0 1 8 8.2c0 7.3-8 11.8-8 11.8z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h3>Quality Guarantee</h3>
+            <p>Not satisfied? We offer returns and refunds within 6 hours of delivery for perishables and 24 hours for other items.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Tracking -->
+    <section class="tracking-section section bg-soft">
+      <div class="box">
+        <div class="section-header">
+          <p class="section-tag">Track Order</p>
+          <h2>Track your order</h2>
+        </div>
+        <div class="tracking-form">
+          <div class="tracking-inputs">
+            <input type="text" id="track-order-id" placeholder="Order ID (e.g. WS-ABC123-26 or #1)" />
+            <input type="tel" id="track-phone" placeholder="Phone number used during order" />
+            <button class="btn-signup" onclick="trackOrder()">Track Order</button>
+          </div>
+          <div id="tracking-result" class="tracking-result"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section section bg-soft">
+      <div class="box cta-content">
+        <h2>Ready to shop?</h2>
+        <p>Browse our catalog and get your groceries delivered to your doorstep in Taraba State.</p>
+        <button class="btn-signup" data-nav="shop" style="font-size:16px;padding:14px 40px">Start Shopping</button>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="box">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <span class="site-logo-text light">SO-CHIMA</span>
+            <p>Your trusted partner for premium groceries and household essentials — delivering across Taraba State.</p>
+          </div>
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <a href="#" data-nav="home">Home</a>
+            <a href="#" data-nav="shop">Shop</a>
+            <a href="#" data-nav="cart">Cart</a>
+          </div>
+          <div class="footer-links">
+            <h4>Service Areas</h4>
+            <a href="#">Jalingo</a>
+            <a href="#">Wukari</a>
+            <a href="#">Bali</a>
+            <a href="#">Gashaka</a>
+          </div>
+          <div class="footer-links">
+            <h4>Contact Us</h4>
+            <a href="https://wa.me/2347076774784" target="_blank">WhatsApp</a>
+            <a href="mailto:hello@sochimaresources.com">hello@sochimaresources.com</a>
+            <a href="#">Jalingo, Taraba State</a>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 SO-CHIMA RESOURCES CONCEPTS. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- ==================== PAGE: SHOP ==================== -->
+  <div id="page-shop" class="page">
+    <div class="shop-page">
+      <!-- Retail Hero -->
+      <div class="retail-hero">
+        <div class="box">
+          <div class="retail-hero-content">
+            <h1>Shop Your Everyday Essentials</h1>
+            <p>Browse our wide selection of groceries, cosmetics, and household supplies at competitive retail prices. Order in regular quantities and get same-day delivery across Taraba State.</p>
+            <div class="retail-hero-stats">
+              <div class="hero-stat"><span class="hero-stat-num" id="retail-product-count-hero">0</span><span class="hero-stat-label">Products</span></div>
+              <div class="hero-stat"><span class="hero-stat-num">4</span><span class="hero-stat-label">Categories</span></div>
+              <div class="hero-stat"><span class="hero-stat-num">Taraba</span><span class="hero-stat-label">Delivery Area</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="shop-header">
+          <div>
+            <h1>Our Products</h1>
+            <p id="product-count">0 products</p>
+          </div>
+          <div class="shop-controls">
+            <input type="text" class="shop-search" placeholder="Search products..." oninput="handleSearch(event)" />
+            <select class="shop-sort" onchange="handleSort(event)">
+              <option value="default">Default</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="name">Name: A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shop-layout">
+          <aside class="shop-sidebar">
+            <h3>Categories</h3>
+            <div class="category-list">
+              <button class="cat-btn active" data-cat="all" onclick="filterCategory('all')">All Products</button>
+              <button class="cat-btn" data-cat="food-staples" onclick="filterCategory('food-staples')">Food Staples</button>
+              <button class="cat-btn" data-cat="cooking-essentials" onclick="filterCategory('cooking-essentials')">Cooking Essentials</button>
+              <button class="cat-btn" data-cat="beauty-care" onclick="filterCategory('beauty-care')">Beauty & Care</button>
+              <button class="cat-btn" data-cat="household-supplies" onclick="filterCategory('household-supplies')">Household Supplies</button>
+            </div>
+          </aside>
+          <div class="mobile-categories">
+            <select onchange="filterCategory(this.value)" aria-label="Filter by category">
+              <option value="all">All Products</option>
+              <option value="food-staples">Food Staples</option>
+              <option value="cooking-essentials">Cooking Essentials</option>
+              <option value="beauty-care">Beauty & Care</option>
+              <option value="household-supplies">Household Supplies</option>
+            </select>
+          </div>
+
+          <div class="product-grid" id="product-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE: WHOLESALE ==================== -->
+  <div id="page-wholesale" class="page">
+    <div class="shop-page">
+      <!-- Wholesale Hero -->
+      <div class="wholesale-hero">
+        <div class="box">
+          <div class="wholesale-hero-content">
+            <div class="wholesale-hero-badge">BULK PRICING</div>
+            <h1>Buy in Bulk and Save More</h1>
+            <p>Designed for retailers, supermarkets, restaurants, and resellers. Enjoy exclusive wholesale prices, flexible quantities, and priority delivery across Taraba State.</p>
+            <div class="wholesale-hero-features">
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Best Wholesale Prices</span>
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> No Minimum Order</span>
+              <span><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg> Free Delivery</span>
+            </div>
+            <button class="btn-signup" onclick="openWholesaleBooking()" style="font-size:16px;padding:14px 36px">Place Bulk Order</button>
+          </div>
+        </div>
+      </div>
+      <div class="box">
+        <div class="shop-header">
+          <div>
+            <h1>Wholesale Catalog</h1>
+            <p id="wholesale-product-count">0 products</p>
+          </div>
+          <div class="shop-controls">
+            <input type="text" class="shop-search" placeholder="Search wholesale..." oninput="handleWholesaleSearch(event)" />
+            <select class="shop-sort" onchange="handleWholesaleSort(event)">
+              <option value="default">Default</option>
+              <option value="price-asc">Price: Low → High</option>
+              <option value="price-desc">Price: High → Low</option>
+              <option value="name">Name: A → Z</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="shop-layout">
+          <aside class="shop-sidebar">
+            <h3>Categories</h3>
+            <div class="category-list" id="wholesale-categories">
+              <button class="cat-btn active" data-cat="all" onclick="filterWholesaleCategory('all')">All Products</button>
+              <button class="cat-btn" data-cat="food-staples" onclick="filterWholesaleCategory('food-staples')">Food Staples</button>
+              <button class="cat-btn" data-cat="cooking-essentials" onclick="filterWholesaleCategory('cooking-essentials')">Cooking Essentials</button>
+              <button class="cat-btn" data-cat="beauty-care" onclick="filterWholesaleCategory('beauty-care')">Beauty & Care</button>
+              <button class="cat-btn" data-cat="household-supplies" onclick="filterWholesaleCategory('household-supplies')">Household Supplies</button>
+            </div>
+          </aside>
+          <div class="mobile-categories">
+            <select id="wholesale-mobile-cat" onchange="filterWholesaleCategory(this.value)" aria-label="Filter by category">
+              <option value="all">All Products</option>
+              <option value="food-staples">Food Staples</option>
+              <option value="cooking-essentials">Cooking Essentials</option>
+              <option value="beauty-care">Beauty & Care</option>
+              <option value="household-supplies">Household Supplies</option>
+            </select>
+          </div>
+
+          <div class="product-grid" id="wholesale-grid"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== PAGE: CART ==================== -->
+  <div id="page-cart" class="page">
+    <div class="cart-page">
+      <div class="box">
+        <h1>Your Cart</h1>
+
+        <div id="cart-empty" class="cart-empty">
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#C9A84C" stroke-width="1"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <h3>Your cart is empty</h3>
+          <p>Looks like you haven't added anything yet. Browse our products and start shopping!</p>
+          <button class="btn-signup" data-nav="shop">Browse Products</button>
+        </div>
+
+        <div id="cart-items" class="cart-items"></div>
+
+        <div id="cart-summary" class="cart-summary" style="display:none">
+          <div class="cart-summary-row"><span>Subtotal</span><span id="cart-subtotal">₦0</span></div>
+          <div class="cart-summary-row"><span>Delivery (Taraba State)</span><span id="cart-delivery">₦0</span></div>
+          <div class="cart-summary-row cart-summary-total"><span>Total</span><span id="cart-total">₦0</span></div>
+          <p class="cart-free-delivery">Free delivery on orders above ₦10,000</p>
+          <button class="btn-signup" style="width:100%;justify-content:center;margin-top:16px" onclick="openCheckout()">Proceed to Checkout</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Checkout Modal -->
+  <div id="checkout-modal" class="modal">
+    <div class="modal-backdrop" onclick="closeCheckout()"></div>
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeCheckout()">&times;</button>
+      <h2>Delivery Details</h2>
+      <p class="modal-sub">Enter your details and we'll confirm your order via WhatsApp.</p>
+      <form id="checkout-form">
+        <div class="form-group">
+          <label>Full Name</label>
+          <input type="text" id="c-name" required placeholder="e.g. Musa Ibrahim" />
+        </div>
+        <div class="form-group">
+          <label>Phone Number</label>
+          <input type="tel" id="c-phone" required placeholder="e.g. 080 1234 5678" />
+        </div>
+        <div class="form-group">
+          <label>Delivery Address</label>
+          <input type="text" id="c-address" required placeholder="Street, neighbourhood, landmark" />
+        </div>
+        <div class="form-group">
+          <label>Town / LGA (Taraba State)</label>
+          <input type="text" id="c-town" required placeholder="e.g. Jalingo, Wukari" />
+        </div>
+        <button type="submit" class="btn-signup" style="width:100%;justify-content:center">Place Order via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast"></div>
+
+  <!-- WhatsApp Float -->
+  <a href="https://wa.me/2347076774784" target="_blank" class="whatsapp-float" title="Chat on WhatsApp" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- Sticky Cart -->
+  <div class="sticky-cart" id="sticky-cart" onclick="navigate('cart')" style="display:none">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/><path d="M3 6h18"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+    <span class="sticky-cart-count" id="sticky-cart-count">0</span>
+    <span class="sticky-cart-label">View Cart</span>
+  </div>
+
+  <!-- ==================== WHOLESALE BOOKING MODAL ==================== -->
+  <div id="wholesale-booking-modal" class="modal">
+    <div class="modal-backdrop" onclick="closeWholesaleBooking()"></div>
+    <div class="modal-content modal-wide">
+      <button class="modal-close" onclick="closeWholesaleBooking()">&times;</button>
+
+      <!-- Step indicators -->
+      <div class="booking-steps">
+        <div class="booking-step active" data-step="1">
+          <div class="step-circle">1</div>
+          <span>Information</span>
+        </div>
+        <div class="booking-step-connector"></div>
+        <div class="booking-step" data-step="2">
+          <div class="step-circle">2</div>
+          <span>Products</span>
+        </div>
+        <div class="booking-step-connector"></div>
+        <div class="booking-step" data-step="3">
+          <div class="step-circle">3</div>
+          <span>Summary</span>
+        </div>
+        <div class="booking-step-connector"></div>
+        <div class="booking-step" data-step="4">
+          <div class="step-circle">4</div>
+          <span>Submit</span>
+        </div>
+      </div>
+
+      <!-- Step 1: Customer Information -->
+      <div class="booking-panel active" id="booking-step-1">
+        <h2>Customer Information</h2>
+        <p class="modal-sub">Please provide your details so we can reach out to you.</p>
+        <div class="booking-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="ws-name" required placeholder="e.g. Musa Ibrahim" />
+            </div>
+            <div class="form-group">
+              <label>Business Name (Optional)</label>
+              <input type="text" id="ws-business" placeholder="e.g. Musa's Supermarket" />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" id="ws-phone" required placeholder="e.g. 080 1234 5678" />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="ws-email" placeholder="e.g. musa@example.com" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label>Delivery Address *</label>
+            <input type="text" id="ws-address" required placeholder="Street, neighbourhood, landmark, town" />
+          </div>
+          <button class="btn-signup" onclick="bookingNext(2)" style="width:100%;justify-content:center;margin-top:16px">Continue to Products</button>
+        </div>
+      </div>
+
+      <!-- Step 2: Product Selection -->
+      <div class="booking-panel" id="booking-step-2">
+        <h2>Select Products</h2>
+        <p class="modal-sub">Choose products and specify quantities for your bulk order.</p>
+        <div class="booking-search">
+          <input type="text" id="ws-product-search" placeholder="Search products..." oninput="filterBookingProducts(this.value)" />
+        </div>
+        <div class="booking-products" id="booking-products-list"></div>
+        <div class="booking-nav">
+          <button class="btn-back" onclick="bookingPrev(1)">← Back</button>
+          <button class="btn-signup" onclick="bookingNext(3)">Continue to Summary</button>
+        </div>
+      </div>
+
+      <!-- Step 3: Order Summary -->
+      <div class="booking-panel" id="booking-step-3">
+        <h2>Order Summary</h2>
+        <p class="modal-sub">Review your order before submitting.</p>
+        <div id="booking-summary" class="booking-summary"></div>
+        <div class="form-group" style="margin-top:16px">
+          <label>Special Instructions (Optional)</label>
+          <textarea id="ws-notes" rows="3" placeholder="Any special requests or delivery notes..."></textarea>
+        </div>
+        <div class="booking-nav">
+          <button class="btn-back" onclick="bookingPrev(2)">← Back</button>
+          <button class="btn-signup" onclick="bookingNext(4)">Continue to Submit</button>
+        </div>
+      </div>
+
+      <!-- Step 4: Submit -->
+      <div class="booking-panel" id="booking-step-4">
+        <h2>Submit Order Request</h2>
+        <p class="modal-sub">Confirm your details and place your wholesale request.</p>
+        <div id="booking-confirm" class="booking-summary"></div>
+        <button class="btn-signup" onclick="submitWholesaleOrder()" id="btn-submit-ws" style="width:100%;justify-content:center;margin-top:20px;font-size:16px;padding:14px">
+          <span id="btn-ws-text">Submit Wholesale Request</span>
+          <span id="btn-ws-loading" style="display:none">Submitting...</span>
+        </button>
+      </div>
+
+      <!-- Success State -->
+      <div id="booking-success" style="display:none">
+        <div class="booking-success-icon">
+          <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h2>Request Submitted!</h2>
+        <p class="booking-success-msg">Thank you for your wholesale request. Our team will contact you within 24 hours to confirm pricing and delivery details.</p>
+        <p class="booking-order-ref">Your Order ID: <strong id="ws-order-no"></strong></p>
+        <button class="btn-signup" onclick="closeWholesaleBooking()" style="margin-top:16px">Done</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js?v=4"></script>
+</body>
+</html>
